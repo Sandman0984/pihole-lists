@@ -1,0 +1,14 @@
+# Kids Custom Blocklist
+
+# Youtube
+0.0.0.0 googlevideo.com
+0.0.0.0 ssl-google-analytics.l.google.com
+0.0.0.0 youtu.be
+0.0.0.0 youtube-nocookie.com
+0.0.0.0 youtube-ui.l.google.com
+0.0.0.0 youtube.com
+0.0.0.0 youtube.googleapis.com
+0.0.0.0 youtubei.googleapis.com
+0.0.0.0 yt.moatads.com
+0.0.0.0 ytimg.com
+0.0.0.0 ytimg.l.google.com
